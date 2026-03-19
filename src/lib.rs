@@ -70,7 +70,7 @@
 //! }
 //!
 //! fn icon<'a>(codepoint: &'a str) -> Text<'a> {
-//!     text(codepoint).font(Font::with_name("example-icons"))
+//!     text(codepoint).font(Font::with_family("example-icons"))
 //! }
 //! ```
 //!
@@ -301,7 +301,7 @@ pub fn {name}<'a>() -> Text<'a> {{
     module.push_str(&format!(
         "\
 fn icon(codepoint: &str) -> Text<'_> {{
-    text(codepoint).font(Font::with_name(\"{file_name}\"))
+    text(codepoint).font(Font::with_family(\"{file_name}\"))
 }}\n"
     ));
 

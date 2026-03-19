@@ -19,5 +19,5 @@ pub fn trash<'a>() -> Text<'a> {
 }
 
 fn icon(codepoint: &str) -> Text<'_> {
-    text(codepoint).font(Font::with_name("example-icons"))
+    text(codepoint).font(Font::with_family("example-icons"))
 }
